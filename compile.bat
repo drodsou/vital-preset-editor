@@ -1,0 +1,1 @@
+pyinstaller --onefile --noconsole vital-preset-editor.py
